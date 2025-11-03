@@ -1,4 +1,4 @@
-mport 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 
 class Login extends StatelessWidget {
   const Login({super.key});
@@ -17,3 +17,12 @@ class Login extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               SizedBox(height: height * 0.04),
+
+              // 🔹 Logo bulat kecil
+              CircleAvatar(
+                radius: width * 0.10, // lebih kecil dari sebelumnya
+                backgroundColor: Colors.green.withOpacity(0.1),
+                backgroundImage: const AssetImage('assets/images/logo.png'),
+              ),
+
+              const SizedBox(height: 16),
