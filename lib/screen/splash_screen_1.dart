@@ -8,6 +8,17 @@ class SplashScreen1 extends StatelessWidget {
   Widget build(BuildContext context) {
     final height = MediaQuery.of(context).size.height;
 
-    return Scaffold();
-  }
-}
+    return Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                 // 🔹 Logo bulat di atas
+                CircleAvatar(
+                  radius: 45,
+                  backgroundColor: Colors.green.withOpacity(0.1),
+                  backgroundImage: const AssetImage('assets/images/logo.png'),
+                ),
