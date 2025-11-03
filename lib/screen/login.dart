@@ -148,7 +148,7 @@ class Login extends StatelessWidget {
                 width: double.infinity,
                 child: OutlinedButton.icon(
                   onPressed: () {},
-                  icon: Image.asset('assets/images/google_logo.png', width: 16),
+                  icon: const Icon(Icons.g_mobiledata, color: Colors.red, size: 20),
                   label: const Text(
                     'Login dengan Google',
                     style: TextStyle(
