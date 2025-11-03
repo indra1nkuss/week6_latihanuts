@@ -22,3 +22,10 @@ class SplashScreen1 extends StatelessWidget {
                   backgroundColor: Colors.green.withOpacity(0.1),
                   backgroundImage: const AssetImage('assets/images/logo.png'),
                 ),
+
+                // 🔹 Gambar utama
+                Image.asset(
+                  'assets/images/splash1.png',
+                  height: height * 0.3,
+                  fit: BoxFit.contain,
+                ),
