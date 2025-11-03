@@ -29,3 +29,22 @@ class SplashScreen1 extends StatelessWidget {
                   height: height * 0.3,
                   fit: BoxFit.contain,
                 ),
+                // 🔹 Teks judul dan subtitle
+                Column(
+                  children: const [
+                    Text(
+                      'Welcome',
+                      style: TextStyle(
+                        fontSize: 28,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.black,
+                      ),
+                    ),
+                    SizedBox(height: 10),
+                    Text(
+                      'Forgot to bring your wallet\nwhen you are shopping?',
+                      style: TextStyle(fontSize: 16, color: Colors.green),
+                      textAlign: TextAlign.center,
+                    ),
+                  ],
+                ),
