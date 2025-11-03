@@ -48,3 +48,12 @@ class SplashScreen1 extends StatelessWidget {
                     ),
                   ],
                 ),
+                 // 🔹 Bullet indicator
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    _buildDot(Colors.green),
+                    _buildDot(Colors.grey),
+                    _buildDot(Colors.grey),
+                  ],
+                ),
