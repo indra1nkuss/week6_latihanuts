@@ -23,12 +23,7 @@ class SplashScreen3 extends StatelessWidget {
                   backgroundImage: const AssetImage('assets/images/logo.png'),
                 ),
 
-                // Gambar utama
-                Image.asset(
-                  'assets/images/splash3.png',
-                  height: height * 0.3,
-                  fit: BoxFit.contain,
-                ),
+                
 
                 // Teks
                 Column(
